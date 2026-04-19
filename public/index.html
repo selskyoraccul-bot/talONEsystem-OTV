@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>OTV — талон</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <div class="app">
+    <div class="ticket-app">
+      <header class="header ticket-header">
+        <div class="brand">
+          <img class="brand-mark" src="/logo.svg" width="48" height="48" alt="" decoding="async" />
+          <div class="brand-text">
+            <h1>OTV</h1>
+            <p class="subtitle">Талон в очередь: один на аккаунт раз в 12 часов</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="ticket-panel" aria-label="Получение талона">
+        <p class="ticket-kicker">Электронная очередь</p>
+        <button type="button" id="btn" class="btn btn-primary btn-ticket">ПОЛУЧИТЬ ТАЛОН</button>
+        <div id="out" class="ticket-out hidden"></div>
+        <p id="err" class="ticket-err hidden"></p>
+      </section>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
